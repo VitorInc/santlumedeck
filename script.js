@@ -1,8 +1,7 @@
 const CAPA = "cartas/capa.png";
-const instagramUrl = "https://instagram.com/seuperfil";
+const instagramUrl = "https://instagram.com/santlume";
 
-// A capa NÃO entra nessa lista.
-// O deck principal tem 100 cartas: day_0 até night_99.
+
 const deck = [
   'cartas/day_0.png',
   'cartas/day_1.png',

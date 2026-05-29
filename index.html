@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SantLume - Baralho</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app" class="app">
+    <section class="card-shell" aria-label="Baralho SantLume">
+      <img id="card" class="card-image" src="cartas/capa.png" alt="Carta do baralho" draggable="false" />
+    </section>
+    <p id="hint" class="hint">toque na tela</p>
+  </main>
+
+  <div id="ageModal" class="modal visible" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <h1>Conteúdo +18</h1>
+      <p>Este baralho é destinado apenas para maiores de 18 anos.</p>
+      <button id="ageConfirm" type="button">Tenho mais de 18 anos</button>
+    </div>
+  </div>
+
+  <div id="instagramModal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <h2>Quer ver mais?</h2>
+      <p>Continue a experiência pelo Instagram.</p>
+      <button id="openInstagram" type="button">Abrir Instagram</button>
+      <button id="closeInstagram" class="secondary" type="button">Continuar no baralho</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
